@@ -1,0 +1,8 @@
+# k678-22b039
+composer.lock
+.DS_Store
+.idea/
+coverage/
+*.log
+node_modules/
+# wn4y-f0a4
